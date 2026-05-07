@@ -1,0 +1,32 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# Environment variables (NEVER commit secrets!)
+.env
+*.env
+
+# Jupyter Notebook outputs
+.ipynb_checkpoints/
+
+# Data files (often too large for Git)
+data/raw/
+*.csv
+*.parquet
+
+# PHP dependencies
+vendor/
+
+# OS files
+.DS_Store        # macOS
+Thumbs.db        # Windows
+
+# IDE settings
+.vscode/settings.json
+.idea/
